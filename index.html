@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Cafeteria</title>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">Aroma & Grano</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#about">Información</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Sección Hero -->
+    <section id="hero" class="seccion-hero">
+      <div class="tarjeta-principal">
+        <span class="etiqueta">Tostador Artesanal</span>
+        <h1>Creado para los momentos de calma.</h1>
+        <p>Experimente el equilibrio perfecto entre granos de origen ético y un tueste magistral, en un espacio diseñado
+          para la conexión y la reflexión.</p>
+      </div>
+
+      <aside class="barra-lateral">
+        <div class="bloque-horarios">
+          <h2>Horarios</h2>
+          <ul class="lista-horarios">
+            <li><span>Lun - Vie</span> <span>7:00 AM - 6:00 PM</span></li>
+            <li><span>Sábado</span> <span>8:00 AM - 5:00 PM</span></li>
+            <li><span>Domingo</span> <span>8:00 AM - 3:00 PM</span></li>
+          </ul>
+        </div>
+
+        <div class="bloque-especial">
+          <h2>Día Especial</h2>
+          <p class="platillo">Latte de miel y lavanda y bollo de cardamomo</p>
+          <p class="precio">$20.000</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 2. Sección Ofertas (Dentro del main) -->
+    <section id="about">
+      <h2>Nuestras Ofertas</h2>
+      <p class="about-description">
+        Una selección cuidadosamente elegida de nuestras mejores mezclas de café y piezas de repostería, elaboradas a la
+        perfección para su disfrute.
+      </p>
+
+      <!-- Contenedor Grid limpio -->
+      <div class="about-grid">
+        <article class="about-item">
+          <img src="imagen1.jpg" alt="Barra de Espresso">
+          <h3>Barra de Espresso</h3>
+          <p class="precio">$5.00</p>
+          <p class="descripcion">
+            Barra de espresso artesanal, elaborada con granos de origen ético y tostado a la perfección.
+          </p>
+          <button class="btn">Comprar</button>
+        </article>
+
+        <article class="about-item">
+          <img src="imagen2.jpg" alt="Postres Artesanales">
+          <h3>Postres Artesanales</h3>
+          <p class="precio">$10.00</p>
+          <p class="descripcion">
+            Postres artesanales elaborados con ingredientes de la más alta calidad.
+          </p>
+          <button class="btn">Comprar</button>
+        </article>
+
+
+      </div>
+    </section>
+    <br>
+    <article class="about-item">
+      <img src="imagen3.jpg" alt="Café de Origen">
+      <h3>Café de Origen</h3>
+      <p class="precio">$10.00</p>
+      <p class="descripcion">
+        Café de origen ético, seleccionado cuidadosamente para garantizar la mejor calidad y sabor.
+      </p>
+      <button class="btn">Comprar</button>
+    </article>
+    <br>
+    <section id="contact" class="seccion-contacto">
+      <!-- Tarjeta de información -->
+      <article class="contacto-tarjeta">
+        <h2>¿Por qué elegirnos?</h2>
+        <p>
+          En Aroma & Grano, nos dedicamos a ofrecer una experiencia de café única y memorable. Nuestros granos son
+          seleccionados cuidadosamente para garantizar la mejor calidad y sabor en cada taza.
+        </p>
+
+        <ul class="contacto-lista">
+          <li>Granos de origen ético y sostenible</li>
+          <li>Tueste artesanal en pequeños lotes</li>
+          <li>Variedad de bebidas y repostería fresca</li>
+        </ul>
+      </article>
+
+      <!-- Formulario de contacto -->
+      <article class="contacto-tarjeta">
+        <h2>Contacto</h2>
+        <p class="contact-description">
+          Si tienes alguna pregunta, no dudes en contactarnos.
+        </p>
+
+        <form class="formulario-contacto">
+          <input type="text" placeholder="Nombre" required>
+          <input type="email" placeholder="Correo electrónico" required>
+          <textarea placeholder="Mensaje" rows="4" required></textarea>
+          <button type="submit" class="btn">Enviar</button>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <!-- 3. Footer fuera del main y de la sección -->
+  <footer class="footer">
+    <p>&copy; 2023 Cafeteria. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
